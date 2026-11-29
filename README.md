@@ -1,6 +1,10 @@
 # THE DAILY GLOBE — 28 November 2026
 
-Entry for the make.fun competition `news-image-20261128`: one image that
+[![make.fun · news-image-20261128](https://make.fun/badge/news-image-20261128.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![rank](https://make.fun/badge/news-image-20261128/dobdobid/news-image-20261128/rank.svg)](https://make.fun/bounty/news-image-20261128/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+[![reward](https://make.fun/badge/news-image-20261128/dobdobid/news-image-20261128/reward.svg)](https://make.fun/bounty/news-image-20261128?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261128)
+
+Entry for the [make.fun news-image-20261128 bounty](https://make.fun/bounty/news-image-20261128): one image that
 sums up the world's news of Saturday 28 November 2026.
 
 ## How it works
